@@ -1,6 +1,6 @@
 # Brivio
 
-Aplikasi Android *personalized checklist* untuk penelitian thesis "Pengembangan Aplikasi Android Brivio dengan Personalized Checklist untuk Membantu Pengguna Mempersiapkan Barang Berdasarkan Aktivitas".
+Aplikasi Android *personalized checklist* untuk penelitian pre-thesis "Pengembangan Aplikasi Android Brivio dengan Personalized Checklist untuk Membantu Pengguna Mempersiapkan Barang Berdasarkan Aktivitas".
 
 Teknologi: Kotlin, Jetpack Compose (Material 3), Room, MVVM. Semua data disimpan di perangkat dan semua rekomendasi dihitung di perangkat.
 
