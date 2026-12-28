@@ -4,14 +4,14 @@
 
 Brivio is a smart packing checklist: you pick an activity, check off what you bring, and after a few sessions it learns which items you actually use (frequency score + Apriori) and suggests them next time.
 
-Thesis project, Computer Science, BINUS University Semarang.
+Pre-thesis project, Computer Science, BINUS University Semarang.
 
 ## Files
 
 | File | Description |
 | --- | --- |
 | `Brivio-v0.4.apk` | Android app, version 0.4 (Android 8.0+) |
-| `Outline Pre-Thesis Brivio.pdf` | Thesis outline (exported from the latest Google Doc) |
+| `Outline Pre-Thesis Brivio.pdf` | Pre-thesis outline (exported from the latest Google Doc) |
 | `source/` | Source code, version 0.4 (see below) |
 
 ## Install the APK
